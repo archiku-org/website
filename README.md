@@ -1,20 +1,13 @@
-Archiku website. Single static page for GitHub Pages.
+Archiku website. Static site for GitHub Pages.
 
 Design system reused from the architectaday site: Bootstrap 5.2, Lato,
 orange #f4623a, pill buttons, orange dividers, transparent nav over the
 hero that shrinks to white on scroll.
 
-Content source of truth: archiku/hq/offering/prose.md (v1.4). The page
-evolves incrementally toward that structure (use cases, personas,
-meet-the-team, qualities, FAQ).
-
-TODO before going live:
-- [ ] replace hero background placeholder (img/bg-hero.jpg)
-- [ ] wire a git remote + deploy (GitHub Pages)
-- [ ] feed owner baseline vocabulary back to hq/offering (Modernization
-      analysis, Architecture/Code Level Extensions, 2Know BV, About facts)
-- [ ] evolve page sections toward prose.md v1.4 (new hero prose, use
-      cases, §4a/§4b, qualities, FAQ)
+Content of record: the published site itself (`_data/` + templates),
+kept aligned with the owner-decided positioning in `AGENTS.md`
+(post-refocus 2026-12: Archiku = 2Know BV's R&D initiative; every
+demonstrated capability is commissionable through 2Know BV consulting).
 
 Resolved in the owner baseline (2026-09-11):
 - [x] portrait photo (img/avatar.png) + public name (About)
@@ -23,4 +16,4 @@ Resolved in the owner baseline (2026-09-11):
 - [x] contact address (Contact)
 - [x] legal form + location (footer: product of 2Know BV)
 - [x] favicon set + webmanifest (img/favicon/, site.webmanifest)
-- [x] price ladder omitted by owner design (flat fee + credit in Process)
+- [x] prices never published (owner design: no price ladder anywhere)

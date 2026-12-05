@@ -59,15 +59,13 @@ architecture consulting practice.
   `/` on the live site.
 - Section `id` values drive anchors and navbar entries — renaming an id
   touches nav + any `#anchor` references in all data files and posts.
-- **Authoritative offering content lives in `../hq/offering/`**
-  (`core-message.md`, `website-copy.md`, `prose.md`) plus
-  `../hq/consolidated.md`. For anything about the offering, pricing or
-  roadmap, check HQ before writing. Back-port rule (§15c): HQ only adopts
-  website wording the owner has explicitly confirmed. HQ still carries
-  the pre-December offer framing on pricing and Phase 0; this file and
-  the live site set the current truth.
+- **The published site is the content of record for the website.** HQ
+  (`../hq/README.md`) holds the Archiku facts (post-refocus: 2Know BV
+  R&D initiative); it does not carry offering copy anymore. Website
+  content lives in `_data/` — changes go through owner-approved data
+  edits here.
 
-## Copy rules (locked, from hq/offering/prose.md)
+## Copy rules (locked, website conventions of record)
 
 - No em-dashes, no semicolons. Short paragraphs.
 - British-leaning spelling: "organisation", "artefacts", **"judgement"**.
