@@ -6,11 +6,42 @@ this file; nothing is duplicated here.
 
 ## What this repo is
 
-The public Archiku marketing website. A Jekyll static site (GitHub Pages
+The public Archiku website. A Jekyll static site (GitHub Pages
 stack, `github-pages` gem pins Jekyll 3.9) that builds from data:
 a single-page homepage, plus the case study, its published analysis,
 the use-case pages, `/faq/`, `/team/` and `/blog/`. CNAME pins the
 custom domain.
+
+## Positioning (owner-decided 2026-12, supersedes the 2026-10 offer framing)
+
+Archiku is the **independent R&D initiative of 2Know BV** in agentic
+workflows for complex enterprise domains. Software archaeology is the
+first proving ground; the end-goal is a **virtual companion analyst**
+that supports any analysis effort, not limited to software, with human
+judgement remaining authoritative. Keeping published knowledge alive is
+one capability of that analyst, not the destination itself. The site is
+a showcase of that research, and it supports Christophe's enterprise
+architecture consulting practice.
+
+- **The current offering remains offered**: everything demonstrated on
+  the site can be commissioned through 2Know BV consulting. Say this in
+  capability framing ("commissioned through 2Know BV consulting"),
+  never as a productised funnel.
+- **No published prices, fee amounts, tier ladders, turnaround SLAs or
+  intake mechanics.** No "Phase 0", no "fixed fee", no "48 business
+  hours", no "risk-free", no credits, no SLOC-based tier pricing. Scope
+  and approach are tailored per engagement; proposals come out of a
+  conversation (`contact@archiku.com`).
+- **Status vocabulary for capabilities** (use consistently):
+  - *Demonstrated in Financials*: proven in the published case study,
+    commissionable today.
+  - *Implemented in Prototype*: working in the current pipeline.
+  - *Research Direction*: active R&D toward the end-goal, no launch
+    dates, future tense always.
+- Measured findings (12.2 manual analyst-days vs. 2 for the Archiku run,
+  200 lines/hour reading baseline, 32.8 agent-days of internal review)
+  are **observed results of the Financials experiment** — keep them,
+  label them as measured results, never as delivery promises.
 
 ## Where the truth lives
 
@@ -21,9 +52,9 @@ custom domain.
   `follow-up.yaml`, `acquire.yaml`, `modernize.yaml`, `usecases.yaml`,
   `team.yaml`, `blog.yaml`. Templates render from data; do not hardcode
   copy in HTML.
-- `navigation.yaml` holds the navbar entries to other pages (Team, FAQ,
-  Blog, Case Study). In-page sections appear in the navbar automatically
-  when they carry a `nav_label`.
+- `navigation.yaml` holds the navbar entries to other pages (Security,
+  Team, FAQ, Blog, Case Study). In-page sections appear in the navbar
+  automatically when they carry a `nav_label`.
 - `setup.yaml` (`root:`) is the base root for navbar/anchor links; it is
   `/` on the live site.
 - Section `id` values drive anchors and navbar entries — renaming an id
@@ -32,7 +63,9 @@ custom domain.
   (`core-message.md`, `website-copy.md`, `prose.md`) plus
   `../hq/consolidated.md`. For anything about the offering, pricing or
   roadmap, check HQ before writing. Back-port rule (§15c): HQ only adopts
-  website wording the owner has explicitly confirmed.
+  website wording the owner has explicitly confirmed. HQ still carries
+  the pre-December offer framing on pricing and Phase 0; this file and
+  the live site set the current truth.
 
 ## Copy rules (locked, from hq/offering/prose.md)
 
@@ -41,23 +74,16 @@ custom domain.
 - Locked vocabulary: "validated baseline analysis", "the Vault",
   **"analyst-days"** (never "man-days"), persona names as written.
 - Spelling: **"Metamodel"** (one word), never "meta-model"/"MetaModel".
-- **Euro amounts use European dot notation**: `€1.500`, `€4.900`,
-  `€9.900` (comma grouping is a defect).
-- Turnaround phrase is **"48 business hours"** (or hyphenated adjective
-  "48-business-hour intake"), never "48-hour".
-- Coming-soon framing is deliberate: Living Repository, Interactive
-  Querying, Continuous Monitoring, Argus, Oracle keep "Coming Soon" /
-  "later this year" wording until the owner says otherwise. Roadmap
-  capabilities are described in future tense ("will watch", "will keep
-  current"), never present tense.
+- Commercial language rules live in **Positioning** above: no prices,
+  fees, SLAs, intake mechanics or dated launch promises anywhere.
+- Roadmap capabilities are described in future tense ("will watch",
+  "will keep current", "the research is building toward"), never present
+  tense, never launch dates.
 - Claims stay process-accurate, not outcome-absolute: the Vault
   "enforces" structure (never "guarantees"); NIS2 wording is "management
   is held accountable" (never "personally liable"); quality statements
   cite the measured evidence (logged review effort) instead of verdicts
   ("at least on par").
-- Do not touch prices or the SLOC ladder without owner instruction: the
-  site ladder is a proposal (HQ open item Q4), offer-based Enterprise
-  tier has no published price.
 
 ## Human-in-the-loop framing (owner-decided 2026-11-16)
 
@@ -74,18 +100,7 @@ and the Archiku Analysis Metamodel; that training is the added value on
 this front. Reviewing is agentic: phrase it as "hardened in multi-pass
 agentic review" or "reviewed by multiple agents in multiple passes" —
 never "structurally validated by a seasoned analyst" or "before human
-validation". Enterprise tier feature wording: "Dedicated priority agent
-training and custom reporting".
-
-## Phase 0 offer (canonical wording, owner-decided 2026-10)
-
-Up to 10K SLOC, analyzed within 48 business hours of onboarding,
-€1.500, fully credited when continuing to a full analysis within 60
-days. If the live presentation shows no value, the customer pays
-nothing: value is judged by the customer, on that presentation; on
-decline the code is purged and the analysis discarded. The deliverable
-(the static analysis site, as published for the Financials case study)
-is received only after proceeding and paying.
+validation".
 
 ## The case study's real/illustrative boundary (locked)
 
@@ -96,13 +111,12 @@ run that produced it and the published reports are real. This boundary
 must stay explicit wherever the story is told (case-study hero closing,
 story intro, final beat, third blog post).
 
-## Homepage flow (owner-approved 2026-10)
+## Homepage flow (owner-approved 2026-10; process + pricing removed 2026-12)
 
 hero (outcome-first: kicker, motto as title, outcome tagline, opener)
-→ tracks ("Three ways in, no wrong door") → use cases → value in
-numbers → benefits → deliverables → method → process → team → pricing
-→ contact. The tracks section is the single CTA-block; the hero itself
-carries no buttons.
+→ tracks ("Three ways in, no wrong door") → use cases → value →
+benefits → deliverables → method → about → contact. The tracks section
+is the single CTA-block; the hero itself carries no buttons.
 
 ## Build & verification
 
@@ -124,7 +138,8 @@ carries no buttons.
 - Section types available in `_includes/sections/`: badge-cards,
   blog-index, cta, faq, hero, intro, numbered-cards, paragraphs,
   pricing-table, profiles, split, steps, story, tabs, tracks,
-  usecase-groups, values.
+  usecase-groups, values. `pricing-table.html` and `steps.html` are
+  currently orphaned (kept deliberately for future reuse).
 
 ## Owner-made design decisions to respect
 
@@ -135,7 +150,9 @@ carries no buttons.
 - The hero shows the outcome first ("Know what your software actually
   does.") with the motto "Uncovering the essence. Keeping it alive."
   as its title line; the archaeology branding stays, but never as the
-  first thing a visitor must decode.
+  first thing a visitor must decode. The hero kicker is
+  "AI-Augmented Functional Analysis" (aligned with the tagline image
+  assets); the R&D framing lives in the `opener_sub`.
 
 ## Session habits that worked here
 

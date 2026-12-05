@@ -74,12 +74,12 @@ supported, owned software.
 ## See for yourself
 
 The case study is not a written-up anecdote. The [story](/case-study/)
-walks through it beat by beat, the [complete analysis as
-delivered](/case-study/financials/reports/functional-analysis/) is online
+walks through it beat by beat, the [complete
+analysis](/case-study/financials/reports/functional-analysis/) is online
 and interlinked, down to the business rules and every claim in it links back
 to the [actual codebase on GitHub](https://github.com/christophevg/financials).
 Reading it takes an hour, which is rather the point of the exercise.
 
 Your version of this story probably has different characters and the same
-question. It starts the same way too: a [48-business-hour
-intake](/#pricing) on one module, at a fixed fee, risk-free.
+question. If you want to discuss how the method applies to your landscape,
+[drop us a line](/#contact).

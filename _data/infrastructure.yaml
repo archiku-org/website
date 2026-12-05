@@ -41,9 +41,8 @@ sections:
       - title: Data transience and automatic purging
         icon: bi-eraser
         text: |
-          Analysis environments operate on a temporary lifespan. Under the
-          Phase 0 intake agreement, if a client determines no value was
-          demonstrated during the live presentation, all ingested code,
+          Analysis environments operate on a temporary lifespan. Upon
+          completion of an analysis engagement, all ingested code,
           intermediate facts and environment states are permanently purged.
 
   # ------------------------------------------------ compute architecture
@@ -172,9 +171,8 @@ sections:
           Source code is ingested into an isolated, single-tenant workspace.
           The Archiku Vault parses the codebase into structured facts defined
           by the Archiku Analysis Metamodel. The raw code is accessed solely
-          by automated analysis agents. Once the engagement concludes, or if a
-          Phase 0 intake shows no value, the codebase and workspace are
-          completely purged.
+          by automated analysis agents. Once the engagement concludes, the
+          codebase and workspace are completely purged.
       - q: Are our prompts or code used to train AI models?
         a: |
           No. Archiku, Ollama and RunPod enforce a strict, contractually
@@ -197,19 +195,19 @@ sections:
           under GDPR.
       - q: Can Archiku deploy into our own infrastructure?
         a: |
-          For Enterprise Estate engagements (150K+ SLOC or complex
-          multi-repository estates), deployment into client-managed VPCs or
-          air-gapped internal infrastructure is available on request, together
-          with custom metamodel tailoring. Get in touch to discuss the
-          configuration that fits your environment.
+          For large-scale enterprise engagements with complex multi-repository
+          estates, deployment into client-managed VPCs or air-gapped internal
+          infrastructure is available on request, together with custom
+          metamodel tailoring.
 
   # ------------------------------------------------ closing CTA
   - id: contact
     type: cta
-    title: Questions left for your security review?
+    title: Questions about our isolation and governance architecture?
     text: |
-      If your security, procurement or data protection team needs more than
-      this page covers, drop us a line. We answer what we can and provide the
-      standing compliance documentation for your vendor file.
+      If your security, architecture or data protection team wants to
+      understand the isolation and governance design in more detail, drop us
+      a line. We answer what we can and provide the standing compliance
+      documentation of our compute partners.
     label: contact @ archiku . com
     link: "mailto:contact@archiku.com"

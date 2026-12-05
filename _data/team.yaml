@@ -1,13 +1,13 @@
 meta:
   title: Archiku | Team
   description: |
-    Meet the agents: four specialized agents and a unified knowledge engine, trained and steered by a master analyst.
+    Inside the agentic architecture: four specialized agents and a unified knowledge engine, trained and steered by a master analyst.
 
 sections:
   - id: hero
     type: intro
     kicker: Team
-    title: Meet our agents!
+    title: Inside the agentic architecture
     intro:
       - |
         Four specialized agents and a unified knowledge engine, trained and steered by a master analyst.
@@ -25,6 +25,9 @@ sections:
       explains findings directly from the Vault. Behind them stands the
       master analyst who designs the method and trains the agents, on 25
       years of analysis experience and the Archiku Analysis Metamodel.
+      Together they demonstrate how separation of concerns, deterministic
+      structural anchoring and multi-pass review tame the non-determinism of
+      large language models.
     items:
       - title: Carter
         icon: bi-map
@@ -53,10 +56,10 @@ sections:
           at once. Every fact, every report, every corner of the analysis is open
           for inspection: Argus is where you and the analysis meet.
         bio2: |
-          Reading reports is only the beginning. In the observatory you browse the
-          full fact base, query it in conversation and raise objections. An
-          objection is a first-class fact too: the platform picks it up and a run
-          works it back into the analysis.
+          Reading reports is only the beginning. The observatory is designed to
+          let you browse the full fact base, query it in conversation and raise
+          objections. An objection is a first-class fact too: the platform picks
+          it up and a run works it back into the analysis.
       - title: Oracle
         icon: bi-compass
         bio1: |
@@ -66,7 +69,8 @@ sections:
           compliance.
         bio2: |
           Every answer carries the same traceability as the analysis it comes
-          from. Consult the Oracle whenever reading code is not the job at hand.
+          from. The Oracle is being trained to explain findings directly from
+          the Vault, whenever reading code is not the job at hand.
     vault:
       title: The Vault
       icon: bi-safe
@@ -74,5 +78,5 @@ sections:
         The Vault holds the universal truth of your software. Every fact it
         holds conforms to the Archiku Analysis Metamodel: structured,
         citation-anchored and versioned. Delivered today as a comprehensive
-        baseline knowledge engine, it forms the exact foundation for our
-        automated tracking dashboard launching soon.
+        baseline knowledge engine, it forms the exact foundation for the
+        automated tracking dashboard the research is building toward.

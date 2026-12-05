@@ -169,7 +169,8 @@ sections:
       label: Read the Case Study Functional Analysis
       link: /case-study/financials/reports/functional-analysis/
       note: |
-        This links to the actual deliverable, exactly as it was delivered:
+        This links to the actual deliverable, as produced by the prototype for
+        the published case study:
         fifteen chapters of traceable insight, from executive summary to
         quirks and sensitivities.<br>
         All fully excavated from the [actual GitHub codebase](https://github.com/christophevg/financials).
@@ -186,7 +187,7 @@ sections:
           <img src="/assets/img/value-timeline.png" class="img-fluid" alt="Chart: analytical readiness over time. An expert augmented by Archiku crosses the readiness threshold far earlier than an expert working alone.">
         </div>
       - |
-        On this Phase 0 scope, the full manual baseline measured about twelve working days. The augmented run delivered the validated analysis in two.
+        On this scope, the full manual baseline measured about twelve working days. The augmented run delivered the validated analysis in two.
       - |
         <small><i>Reading rates from Microsoft Research (Meyer et al., "<a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2019/04/devtime-preprint-TSE19.pdf">Today was a Good Day</a>", 5,971 developers), focus factors from RescueTime and the US Bureau of Labor Statistics. The full derivation: <em><a href="/blog/the-cost-of-software-archaeology">The cost of software archaeology</a></em>, on the <a href="/blog/">Archiku blog</a>.</i></small>
 
@@ -197,7 +198,8 @@ sections:
       An AI-built tool that outgrew its prompt engineer. A delivery you need
       to verify. A system nobody dares to touch. Whatever shape your
       version of the Financials App takes, the path is the same: an
-      independent, validated map of what it really does, delivered in
-      days.
-    label: Request a Risk-Free Preview Analysis
-    link: "mailto:contact@archiku.com"
+      independent, validated map of what it really does. If you want to
+      discuss how the method applies to your landscape, drop us a line at
+      contact@archiku.com.
+    label: Explore the Published Analysis
+    link: /case-study/financials/

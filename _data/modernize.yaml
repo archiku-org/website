@@ -10,8 +10,8 @@ sections:
       it actually does. Too often that knowledge has left the building,
       and the decision is deferred year after year, or taken on instinct.
     - |
-      Archiku delivers the objective insight the decision needs, in days
-      at a fixed fee, before you commit capital or developer hours. The facts
+      Archiku delivers the objective insight the decision needs, before you
+      commit capital or developer hours. The facts
       of what the system does today, weighed against your constraints and your
       preferences, so the choice is yours and it is grounded.
 - id: cases
@@ -33,7 +33,7 @@ sections:
         knows what the system does. You need the business case grounded in
         facts first.
       text: |
-        Archiku provides that insight in days at a fixed fee, so you can
+        Archiku provides that insight in days, so you can
         budget and decide based on facts instead of guesswork. And whatever
         you decide, the analysis documents what you started from.
     - title: The in-house tool everybody loves

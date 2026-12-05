@@ -42,8 +42,8 @@ sections:
           have no stake in their work. That is the point: an independent analysis
           of what was actually delivered. If your vendor is doing well, the
           analysis shows it, and you finally have the evidence. If it is not, you
-          see that early, in traceable findings, and our upcoming Argus module is
-          designed to monitor those changes, ongoing, on your behalf later this year.
+          see that early, in traceable findings, and our upcoming Argus module
+          is designed to monitor those changes, ongoing, on your behalf.
       - q: What if the analysis is wrong?
         a: |
           This can happen. To deliver your analysis in a timely fashion, we rely on
@@ -59,8 +59,8 @@ sections:
         a: |
           The standard pipeline covers mainstream backend languages such as Java,
           C#, Python and PHP. Other stacks are possible after a short
-          exploration. The Phase 0 intake is where we confirm fit before any
-          commitment.
+          exploration, where we confirm fit for your codebase before any
+          engagement.
       - q: How is this different from AI coding assistants like Copilot or Cursor?
         a: |
           Those tools help developers write code. Archiku produces independent
@@ -84,25 +84,27 @@ sections:
       - q: How is this different from a consultancy audit?
         a: |
           A classic audit bills a team by the day and hands you a report. Archiku
-          delivers a validated baseline analysis in days at a fixed fee,
-          traceable to the exact line of code and hardened by multi-pass agentic
-          review. And it
-          does not have to end at that initial delivery: When Argus arrives, it can monitor the evolution of your codebases, paired with the Vault, it even offers an interactive platform for your analysts to interact and work together with the Archiku team of agents.
-      - q: What does it cost?
+          produces a validated baseline analysis, traceable to the exact line of
+          code and hardened by multi-pass agentic review. And it does not have
+          to end at that initial delivery: when Argus arrives, it can monitor
+          the evolution of your codebases, and paired with the Vault it even
+          offers an interactive platform for your analysts to interact and work
+          together with the Archiku team of agents.
+      - q: Is Archiku a commercial product?
         a: |
-          - **Phase 0 Intake:** €1.500 flat fee for a core module or micro-service (up to 10K SLOC). 100% risk-free: if the live presentation shows no value, you pay €0.
-          - **Core Systems & Platforms:** Fixed tiers at €4.900 (up to 50K SLOC) and €9.900 (up to 150K SLOC). Larger multi-repo estates receive custom pricing.
-          - **The Credit:** When you proceed to a full system tier, your €1.500 intake fee is 100% credited back and deducted straight from your invoice.
-          - **Supporting Services** like Vault, Argus and Oracle are customized to meet your requirements and are accessible through a monthly subscription fee.
-      - q: What does "no value shown" actually mean?
+          No. Archiku is an active research and development initiative of 2Know
+          BV. The method and the platform mature through real case studies,
+          like the Financials analysis published on this site. There is no
+          off-the-shelf product to subscribe to: the demonstrated capabilities
+          are applied in client engagements through 2Know BV consulting,
+          tailored to the landscape in question.
+      - q: Can we commission an analysis of our own systems?
         a: |
-          The Phase 0 intake ends with a live presentation of your module's
-          analysis, demonstrated down to line-cited findings. Value is judged
-          by you, on that presentation. If it holds no value for you, you say
-          so and the engagement ends there: nothing to pay, your code purged,
-          the analysis discarded. You only receive the deliverable, the static
-          analysis site you saw in the case study, when you proceed and pay
-          the fixed fee.
+          Yes. Organisations facing legacy modernisation, acquisition due
+          diligence or complex system onboarding can commission targeted
+          analyses built on the capabilities demonstrated in the published
+          case study. Scope and approach are tailored to your situation, so
+          reach out and you receive a concrete proposal.
       - q: What happens to my code after the engagement?
         a: |
           It stays yours and it stays yours alone. It lives in the isolated
@@ -116,12 +118,13 @@ sections:
       - q: How do the agents get access to our code?
         a: |
           On our hardware, in an isolated per-client environment, under NDA, with
-          the access you choose to grant: a copy of one module for Phase 0, or a
-          read-only view of your repository for ongoing monitoring. You define exactly
-          what is accessed and nothing leaves that perimeter.
+          the access you choose to grant: a copy of a module for a first
+          analysis, or a read-only view of your repository for ongoing
+          monitoring. You define exactly what is accessed and nothing leaves
+          that perimeter.
       - q: Is Archiku fully automated?
         a: |
-          No, and deliberately so. Archiku runs a specialized, multi-pass pipeline: your codebase is first mapped into structural facts, every analysis fact is anchored onto them, objections raised in review are resolved and narratives are derived on top of the facts. A veteran master analyst trains the agents and their agentic loops, on 25 years of analysis experience and the Archiku Analysis Metamodel. That training and pipeline monitoring is our added value, putting your experts in de driver's seat as the truly augmented humans in the loop.
+          No, and deliberately so. Archiku runs a specialized, multi-pass pipeline: your codebase is first mapped into structural facts, every analysis fact is anchored onto them, objections raised in review are resolved and narratives are derived on top of the facts. A veteran master analyst trains the agents and their agentic loops, on 25 years of analysis experience and the Archiku Analysis Metamodel. That training and pipeline monitoring is our added value, putting your experts in the driver's seat as the truly augmented humans in the loop.
       - q: What is the Archiku Analysis Metamodel?
         a: |
           It is the declarative model that defines what a finding may be: the fact
@@ -131,8 +134,8 @@ sections:
           grounded, not generated.
       - q: Can Archiku support our internal analysis methodology?
         a: |
-          Yes. That is our enterprise offering. The Archiku Metamodel is configuration,
-          not code, so we can tailor it to your own analysis artefacts: your fact
-          types, relations and taxonomies. Custom agents are then matched to
-          those artefacts, producing and consuming exactly the facts your
-          methodology needs, on the same grounded, traceable platform.
+          Yes. The Archiku Metamodel is configuration, not code, so it can be
+          tailored to your own analysis artefacts: your fact types, relations
+          and taxonomies. Custom agents are then matched to those artefacts,
+          producing and consuming exactly the facts your methodology needs,
+          on the same grounded, traceable platform.
