@@ -16,4 +16,5 @@ Resolved in the owner baseline (2026-09-11):
 - [x] contact address (Contact)
 - [x] legal form + location (footer: product of 2Know BV)
 - [x] favicon set + webmanifest (img/favicon/, site.webmanifest)
-- [x] prices never published (owner design: no price ladder anywhere)
+- [x] prices never published (owner design: nothing for sale on the site;
+  the R&D repositioning of 2026-12 removed the offer layer entirely)
